@@ -1,0 +1,5 @@
+model,cv_auc,test_auc,test_avg_precision,test_brier,cutoff,caught,missed,false_alarms,recall,precision,cost
+Logistic regression,0.7554,0.7415,0.5,0.143,0.18,833,494,1167,0.6277,0.4165,3637
+Gradient boosting,0.7841,0.7799,0.554,0.135,0.15,1056,271,1969,0.7958,0.3491,3324
+Rule: flag anyone late now,,,,,,660,667,664,0.4974,0.4985,3999
+Flag nobody,,,,,,0,1327,0,0.0,,6635

@@ -1,0 +1,5 @@
+repayment_status,clients,share_of_clients_pct,default_rate_pct,share_of_defaults_pct
+0 - not late,23182,77.3,13.8,48.3
+1 month late,3688,12.3,33.9,18.9
+2 months late,2667,8.9,69.1,27.8
+3+ months late,463,1.5,71.9,5.0
